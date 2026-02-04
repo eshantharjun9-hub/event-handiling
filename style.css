@@ -1,0 +1,86 @@
+* {
+  user-select: none;
+  font-family: "Gill Sans";
+}
+button {
+  cursor: pointer;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(222, 228, 233);
+}
+
+.main {
+  display: flex;
+  width: 98vw;
+  min-height: 400px;
+
+  margin: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  margin: 10px;
+}
+.left {
+  border: 2px solid black;
+  width: 60%;
+  background: orange;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 400px;
+}
+.right {
+  border: 2px solid black;
+
+  padding: 10px;
+  width: 39%;
+  min-height: 500px;
+  background: rgb(235, 209, 209);
+  border-radius: 10px;
+  overflow: hidden;
+}
+#grand {
+  height: 100%;
+  width: 100%;
+  background: rgb(236, 170, 236);
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+#parent {
+  height: 80%;
+  width: 80%;
+  background: rgb(116, 212, 133);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#btn {
+  padding: 10px;
+  margin: 2px;
+  background-color: rgb(22, 86, 215);
+  border: none;
+  border-radius: 10px;
+  color: wheat;
+}
+.bar {
+  display: flex;
+  justify-content: space-between;
+  height: 20px;
+  padding: 10px;
+  align-items: center;
+}
+#clearBtn {
+  padding: 5px;
+  background-color: bisque;
+  border: none;
+  border-radius: 5px;
+}

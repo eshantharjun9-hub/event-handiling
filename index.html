@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../clll/style.css" />
+  </head>
+  <body>
+    <header>
+      <h2>Event Flow Playground</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+    </header>
+
+    <div class="main">
+      <div class="left">
+        <div id="grand">
+          Grandparent
+          <div id="parent">
+            Parent
+            <button id="btn">Click me</button>
+            <div id="child"></div>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="bar">
+          <h2>Event log</h2>
+          <button id="clearBtn">Clear cont</button>
+        </div>
+        <p id="text"></p>
+      </div>
+    </div>
+    <script src="../clll/script.js"></script>
+  </body>
+</html>
